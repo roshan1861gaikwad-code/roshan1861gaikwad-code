@@ -1,99 +1,106 @@
 <div align="center">
-
-# Roshan Gaikwad
-
-**Student · Aspiring AI Engineer**
-
-I’m a student learning programming and exploring how AI can solve useful problems. I enjoy building small projects, improving my development skills, and turning ideas into working prototypes.
-
-[Portfolio / Learning Project](https://interact18.netlify.app/) · [GitHub Profile](https://github.com/roshan1861gaikwad-code)
-
+  <h1>Roshan Gaikwad</h1>
+  <img
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=1&pause=999999999&color=00FFFF&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+%E2%80%A2+Machine+Learning+%E2%80%A2+Deep+Learning+%E2%80%A2+Generative+AI"
+    alt="Artificial Intelligence • Machine Learning • Deep Learning • Generative AI"
+  />
 </div>
 
----
-
-## About
-
-- 🎓 Student focused on building strong foundations in computer science.
-- 🐍 Learning Python and developing my problem-solving skills.
-- 🤖 Interested in artificial intelligence, automation, and interactive learning tools.
-- 🧪 Learning by building projects, testing ideas, and improving them step by step.
-
-## Featured Project
-
-### Interact — Interactive Learning Website
-
-A learning project focused on Physics, Chemistry, and Mathematics, designed to make concepts easier to explore through an interactive website.
-
-- **Live demo:** [interact18.netlify.app](https://interact18.netlify.app/)
-- **Status:** Personal project; see the live site and repository for the current implementation.
-- **Focus:** Educational content, navigation, and interactive learning experiences.
-
-> The live demo link is included from my project information. I couldn't independently confirm its current availability during this README update.
-
-## Skills & Tools
-
-**Learning / using:** Python fundamentals, HTML, CSS, AI-assisted development tools.
-
-**Currently exploring:** Data structures and algorithms, mathematics for AI, machine learning fundamentals, and better software-development practices.
-
-*This list is intentionally conservative and should be updated as I gain practical experience.*
-
-## Current Focus
-
-1. Strengthen Python fundamentals and problem-solving.
-2. Learn Git and GitHub workflows.
-3. Build and document useful projects.
-4. Progress toward mathematics, data structures, and machine learning.
-
-## How I Build
-
-- Keep project goals and limitations clear.
-- Prefer working features over impressive-sounding claims.
-- Document setup instructions and known issues.
-- Improve projects in small, testable steps.
-
-<!-- Optional: Add a contribution/statistics card after verifying that it renders correctly.
-     Avoid treating third-party statistics as a measure of engineering skill. -->
-
+<h2 align="center">Skills</h2>
 <div align="center">
+  <!-- Full color Devicons -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="60" height="60" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="60" height="60" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="60" height="60" />
+  &nbsp;&nbsp;&nbsp;
+  
+  <!-- Monochrome Simple Icons for the rest -->
+  <img src="https://cdn.simpleicons.org/github/white" alt="GitHub" width="60" height="60" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/replit/F26207" alt="Replit" width="60" height="60" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/n8n/FF6D5A" alt="n8n" width="60" height="60" />
+</div>
 
-[View my repositories](https://github.com/roshan1861gaikwad-code?tab=repositories) · [View my contributions](https://github.com/roshan1861gaikwad-code?tab=overview)
+<br>
+
+<div align="left">
+
+## 🧑‍💻 About Me
+
+- 🎓 Student Developer passionate about technology and innovation.
+- 🐍 Currently learning Python, programming fundamentals, and problem-solving.
+- 🌐 Building knowledge in HTML, CSS, and web development.
+- 📐 Strengthening my mathematics and analytical thinking.
+- 🤖 Exploring Artificial Intelligence, Machine Learning, and Generative AI.
+- ⚡ Interested in AI tools, automation, and intelligent systems.
 
 </div>
 
----
+<div align="left">
 
-<div align="center">
+## 🚀 What I'm Working On
+
+- **Artificial Intelligence (AI)** – Intelligent systems, AI applications and AI-powered products.
+- **Machine Learning (ML)** – Predictive models, algorithms and data-driven systems.
+- **Generative AI & LLMs** – AI agents, chatbots and multi-LLM systems.
+- **Python Development** – Programming, logic building and automation.
+- **AI Automation** – Workflow automation and autonomous agents.
+- **Web Development** – HTML, CSS, JavaScript and interactive web applications.
+- **Data Science & Analytics** – Data analysis, visualization and statistics.
+- **System Design** – Designing scalable software and intelligent architectures.
+
 </div>
 
-## My AI Engineer Roadmap
+<div align="left">
 
-```mermaid
-flowchart TD
-    A["Python Fundamentals"] --> B["Mathematics for AI"]
-    B --> C["Data Analysis"]
-    C --> D["Machine Learning"]
-    D --> E["Deep Learning"]
-    E --> F["Generative AI and LLMs"]
-    F --> G["AI Engineering"]
+## 🔍 Exploring
 
-    A -.-> P1["Python Projects"]
-    C -.-> P2["Data Projects"]
-    D -.-> P3["ML Projects"]
-    F -.-> P4["Build AI Apps"]
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="40" height="40" /> <b>TensorFlow</b> &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="40" height="40" /> <b>PyTorch</b> &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="40" height="40" /> <b>Scikit-learn</b> &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40" /> <b>Pandas</b> &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40" /> <b>NumPy</b>
+</p>
 
-    P1 --> PORT["Portfolio"]
-    P2 --> PORT
-    P3 --> PORT
-    P4 --> PORT
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40" height="40" /> <b>Matplotlib</b> &nbsp;&nbsp;
+  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="40" height="40" /> <b>Hugging Face</b> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="40" height="40" /> <b>Gemini</b> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/langchain/FFFFFF" width="40" height="40" /> <b>LangChain</b>
+</p>
 
-    classDef learning fill:#14253A,stroke:#38BDF8,color:#FFFFFF
-    classDef projects fill:#123B3B,stroke:#5EEAD4,color:#FFFFFF
-    classDef goal fill:#164E63,stroke:#67E8F9,color:#FFFFFF
+</div>
 
-    class A,B,C,D,E,F learning
-    class P1,P2,P3,P4 projects
-    class G,PORT goal
-```
+
+## 🚀 Mini Projects
+
+| # | Project | Repository |
+|:---:|---|---|
+| 01 | 🎯 Number Guessing Game | [View Project](https://github.com/roshan1861gaikwad-code/mini-Project-1-Number-Guessing-Game) |
+| 02 | 🧮 Calculator | [View Project](https://github.com/roshan1861gaikwad-code/mini-Project-2-Calculator) |
+| 03 | 🔐 Password Generator | [View Project](https://github.com/roshan1861gaikwad-code/mini-Project-3-Password-Generator) |
+| 04 | ✅ Task Tracker | [View Project](https://github.com/roshan1861gaikwad-code/mini-Project-4-Task-Tracker) |
+| 05 | 📊 Student Performance Manager | [View Project](https://github.com/roshan1861gaikwad-code/mini-Project-5-Student-Performance-Manager) |
+| 06 | 💰 Expense Tracker | [View Project](https://github.com/roshan1861gaikwad-code/mini-Project-6-Expense-Tracker) |
+| 07 | 📁 File Organizer | [View Project](https://github.com/roshan1861gaikwad-code/mini-Project-7-File-Organizer) |
+
+<div align="left">
+
+## 📬 Connect with Me
+
+<p>
+  <a href="mailto:roshan1861gaikwad@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="40" height="40" /> <b>Gmail</b>
+  </a> &nbsp;&nbsp;&nbsp;&nbsp;
+  
+  <a href="https://github.com/roshan1861gaikwad-code">
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="40" height="40" /> <b>GitHub</b>
+  </a>
+</p>
+
+</div>
 
