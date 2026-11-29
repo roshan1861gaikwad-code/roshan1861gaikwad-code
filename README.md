@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="banner.png" alt="Roshan Gaikwad - Think | Build | Test" width="100%" />
+  <img src="https://i.imgur.com/Cxg5y9O.png" alt="Roshan Gaikwad - Think | Build | Test" width="100%" />
 
   <br><br>
 
