@@ -1,5 +1,9 @@
 <div align="center">
 
+  <img src="banner.png" alt="Roshan Gaikwad - Think | Build | Test" width="100%" />
+
+  <br><br>
+
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Roshan+Gaikwad;Student+Developer+%7C+AI+%26+ML+Enthusiast;Building+%E2%80%A2+Learning+%E2%80%A2+Exploring" alt="Typing SVG" />
 
   <br>
