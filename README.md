@@ -1,106 +1,124 @@
 <div align="center">
-  <h1>Roshan Gaikwad</h1>
-  <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=1&pause=999999999&color=00FFFF&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+%E2%80%A2+Machine+Learning+%E2%80%A2+Deep+Learning+%E2%80%A2+Generative+AI"
-    alt="Artificial Intelligence • Machine Learning • Deep Learning • Generative AI"
-  />
-</div>
 
-<h2 align="center">Skills</h2>
-<div align="center">
-  <!-- Full color Devicons -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="60" height="60" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="60" height="60" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="60" height="60" />
-  &nbsp;&nbsp;&nbsp;
-  
-  <!-- Monochrome Simple Icons for the rest -->
-  <img src="https://cdn.simpleicons.org/github/white" alt="GitHub" width="60" height="60" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/replit/F26207" alt="Replit" width="60" height="60" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/n8n/FF6D5A" alt="n8n" width="60" height="60" />
-</div>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Roshan+Gaikwad;Student+Developer+%7C+AI+%26+ML+Enthusiast;Building+%E2%80%A2+Learning+%E2%80%A2+Exploring" alt="Typing SVG" />
 
-<br>
+  <br>
 
-<div align="left">
-
-## 🧑‍💻 About Me
-
-- 🎓 Student Developer passionate about technology and innovation.
-- 🐍 Currently learning Python, programming fundamentals, and problem-solving.
-- 🌐 Building knowledge in HTML, CSS, and web development.
-- 📐 Strengthening my mathematics and analytical thinking.
-- 🤖 Exploring Artificial Intelligence, Machine Learning, and Generative AI.
-- ⚡ Interested in AI tools, automation, and intelligent systems.
+  <p>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+    <img src="https://img.shields.io/badge/AI%20%26%20ML-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+    <img src="https://img.shields.io/badge/Web%20Dev-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+    <img src="https://img.shields.io/badge/Automation-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white" />
+  </p>
 
 </div>
 
-<div align="left">
+---
 
-## 🚀 What I'm Working On
+## ✦ About Me
 
-- **Artificial Intelligence (AI)** – Intelligent systems, AI applications and AI-powered products.
-- **Machine Learning (ML)** – Predictive models, algorithms and data-driven systems.
-- **Generative AI & LLMs** – AI agents, chatbots and multi-LLM systems.
-- **Python Development** – Programming, logic building and automation.
-- **AI Automation** – Workflow automation and autonomous agents.
-- **Web Development** – HTML, CSS, JavaScript and interactive web applications.
-- **Data Science & Analytics** – Data analysis, visualization and statistics.
-- **System Design** – Designing scalable software and intelligent architectures.
+I'm **Roshan Gaikwad**, a student developer from **India** passionate about technology and innovation.
 
-</div>
+I enjoy turning ideas into working software, strengthening my fundamentals, and exploring the exciting world of **Artificial Intelligence**, **Machine Learning**, and **Generative AI**.  
+Outside of coding, I focus on mathematics, analytical thinking, and continuous learning.
 
-<div align="left">
+- Currently learning **Python**, programming fundamentals & problem-solving  
+- Building knowledge in **HTML, CSS** and web development  
+- Exploring **AI tools**, automation, and intelligent systems  
 
-## 🔍 Exploring
+---
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="40" height="40" /> <b>TensorFlow</b> &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="40" height="40" /> <b>PyTorch</b> &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="40" height="40" /> <b>Scikit-learn</b> &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40" /> <b>Pandas</b> &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40" /> <b>NumPy</b>
-</p>
+## 🛠 Tech Stack
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40" height="40" /> <b>Matplotlib</b> &nbsp;&nbsp;
-  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="40" height="40" /> <b>Hugging Face</b> &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="40" height="40" /> <b>Gemini</b> &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/langchain/FFFFFF" width="40" height="40" /> <b>LangChain</b>
-</p>
+### Languages & Markup
 
-</div>
+| Category | Technologies |
+|:---------|:-------------|
+| **Programming** | `Python` · `C` · `C++` · `Java` |
+| **Markup / Web** | `HTML5` · `CSS3` |
 
+### IDEs & Developer Tools
 
-## 🚀 Mini Projects
+`VS Code` · `Git` · `GitHub` · `Replit` · `n8n`
 
-| # | Project | Repository |
-|:---:|---|---|
-| 01 | 🎯 Number Guessing Game | [View Project](https://github.com/roshan1861gaikwad-code/mini-Project-1-Number-Guessing-Game) |
-| 02 | 🧮 Calculator | [View Project](https://github.com/roshan1861gaikwad-code/mini-Project-2-Calculator) |
-| 03 | 🔐 Password Generator | [View Project](https://github.com/roshan1861gaikwad-code/mini-Project-3-Password-Generator) |
-| 04 | ✅ Task Tracker | [View Project](https://github.com/roshan1861gaikwad-code/mini-Project-4-Task-Tracker) |
-| 05 | 📊 Student Performance Manager | [View Project](https://github.com/roshan1861gaikwad-code/mini-Project-5-Student-Performance-Manager) |
-| 06 | 💰 Expense Tracker | [View Project](https://github.com/roshan1861gaikwad-code/mini-Project-6-Expense-Tracker) |
-| 07 | 📁 File Organizer | [View Project](https://github.com/roshan1861gaikwad-code/mini-Project-7-File-Organizer) |
+### Currently Exploring
 
-<div align="left">
+`TensorFlow` · `PyTorch` · `Scikit-learn` · `Pandas` · `NumPy` · `Matplotlib` · `Hugging Face` · `LangChain` · `Gemini`
+
+---
+
+## 📂 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🎯 Number Guessing Game</h3>
+      <p>Classic number guessing game built in Python. Practice with loops, conditionals and user input.</p>
+      <a href="https://github.com/roshan1861gaikwad-code/mini-Project-1-Number-Guessing-Game">View Project →</a>
+    </td>
+    <td width="50%">
+      <h3>🧮 Calculator</h3>
+      <p>Simple yet functional calculator implementing basic arithmetic operations.</p>
+      <a href="https://github.com/roshan1861gaikwad-code/mini-Project-2-Calculator">View Project →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🔐 Password Generator</h3>
+      <p>Secure random password generator with customizable length and character sets.</p>
+      <a href="https://github.com/roshan1861gaikwad-code/mini-Project-3-Password-Generator">View Project →</a>
+    </td>
+    <td width="50%">
+      <h3>✅ Task Tracker</h3>
+      <p>Command-line task management tool to add, list and complete tasks.</p>
+      <a href="https://github.com/roshan1861gaikwad-code/mini-Project-4-Task-Tracker">View Project →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>📊 Student Performance Manager</h3>
+      <p>Track and manage student marks and performance data.</p>
+      <a href="https://github.com/roshan1861gaikwad-code/mini-Project-5-Student-Performance-Manager">View Project →</a>
+    </td>
+    <td width="50%">
+      <h3>💰 Expense Tracker</h3>
+      <p>Personal finance helper to record and analyze daily expenses.</p>
+      <a href="https://github.com/roshan1861gaikwad-code/mini-Project-6-Expense-Tracker">View Project →</a>
+    </td>
+  </tr>
+</table>
+
+> More mini projects available in my [practice-projects](https://github.com/roshan1861gaikwad-code/practice-projects) repository.
+
+---
+
+## ☾ Currently Exploring
+
+- Strengthening **Data Structures**, **Algorithms** and problem-solving skills  
+- Writing cleaner and more maintainable Python code  
+- Building complete software projects from scratch  
+- Diving deeper into **AI / Machine Learning** and **Generative AI**  
+- Learning automation workflows and AI agents  
+
+---
 
 ## 📬 Connect with Me
 
 <p>
   <a href="mailto:roshan1861gaikwad@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="40" height="40" /> <b>Gmail</b>
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  &nbsp;
   <a href="https://github.com/roshan1861gaikwad-code">
-    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="40" height="40" /> <b>GitHub</b>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
-</div>
+---
 
+<div align="center">
+
+**✦ Code · Build · Learn ✦**  
+Thanks for visiting my corner of GitHub!
+
+</div>
